@@ -1,0 +1,71 @@
+{
+ "_ghi_chu": "Clip 25 V3: hook mặt kí giấy → 5 góc POV chồng quay vòng quanh (src/pov.mp4 = IMG_7943 0-33s tonemap, kéo dọc 5%) → cầm 2 phiếu. 1 khối chữ cố định suốt clip (make_bigtext.py text3.txt 46 1200). V4: 20-22/10 vàng to x1.5 + 🤣🤣 (make_bigtext2.py text4.txt 46 1200). V5: 20-22/10 vàng x1.2, chung dòng như V3 (make_bigtext3.py text5.txt 46 1185). V6 (đăng lại vì V5 flop): xếp lại cảnh, mở bằng cảnh cầm phiếu cười; bỏ chữ 'giảm 10%' (text6.txt). V7: như V6 nhưng KHÔNG chữ (Mira tự ghi), thêm phóng nhẹ 1.06 vài cảnh cho khác bản cũ. V8: cảnh cuối đổi sang papers2.mp4 (IMG_7948 14,5-16,5s xoay người khoe phiếu) cho khác cảnh đầu. V9: canh theo nhạc Manifest (Âm thanh.mov): đứng/đi 0-4s, cú nhấn 4,0s vào kí giấy, cú nhấn 7,7s vào cận mặt. Mờ 0,2s.",
+ "source_dir": "/Users/mira/video-tools/tmp/clip25/src",
+ "output": "/Users/mira/Library/CloudStorage/OneDrive-SharedLibraries-OneDrive-Personal/6. Tiktok-Utube Project/2. Trinh Ơi Bầu Rồi - code/3-thanh-pham/25. Vinmec dang có chtrinh khuyen mai - V9 không chữ.mp4",
+ "segments": [
+  {
+   "file": "papers.mp4",
+   "start": 1.5,
+   "zoom": 1.06,
+   "y": 0.3,
+   "dur": 2.1
+  },
+  {
+   "file": "papers2.mp4",
+   "start": 0.0,
+   "dur": 1.3
+  },
+  {
+   "file": "papers2.mp4",
+   "start": 6.0,
+   "zoom": 1.06,
+   "y": 0.3,
+   "dur": 1.05
+  },
+  {
+   "file": "sign.mp4",
+   "start": 5.5,
+   "dur": 1.45
+  },
+  {
+   "file": "pov.mp4",
+   "start": 13.0,
+   "zoom": 1.06,
+   "y": 0.3,
+   "dur": 1.1
+  },
+  {
+   "file": "pov.mp4",
+   "start": 2.0,
+   "dur": 1.05
+  },
+  {
+   "file": "pov.mp4",
+   "start": 24.5,
+   "dur": 0.95
+  },
+  {
+   "file": "pov.mp4",
+   "start": 30.0,
+   "dur": 1.7
+  },
+  {
+   "file": "sign.mp4",
+   "start": 7.2,
+   "zoom": 1.06,
+   "y": 0.3,
+   "dur": 1.8
+  }
+ ],
+ "transitions": [
+  0.2,
+  0.2,
+  0.2,
+  0.2,
+  0.2,
+  0.2,
+  0.2,
+  0.2
+ ],
+ "texts": []
+}

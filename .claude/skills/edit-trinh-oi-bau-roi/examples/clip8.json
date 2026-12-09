@@ -1,0 +1,20 @@
+{
+  "_ghi_chu": "Clip 8 - Xem clip ngta nhớ mất em bé số 1 (bản Mira chốt: 15,8s). Hook cận mặt khóc → lau nước mắt → xoa bụng (punch-in) → cúi nhìn bụng cười. Nhạc: piano.py 15.77 8.25",
+  "source_dir": "/Users/mira/Library/CloudStorage/OneDrive-SharedLibraries-OneDrive-Personal/6. Tiktok-Utube Project/2. Trinh Ơi Bầu Rồi - code/1-video-goc/8. Xem clip ngta nhớ mất em bé số 1",
+  "output": "/Users/mira/Library/CloudStorage/OneDrive-SharedLibraries-OneDrive-Personal/6. Tiktok-Utube Project/2. Trinh Ơi Bầu Rồi - code/3-thanh-pham/8. Xem clip ngta nhớ mất em bé số 1.mp4",
+  "segments": [
+    {"file": "IMG_7173 2.MOV", "start": 0,   "dur": 2.77},
+    {"file": "IMG_7173.MOV",   "start": 0,   "dur": 3.6},
+    {"file": "IMG_7173.MOV",   "start": 4.3, "dur": 3.3, "zoom": 1.12, "x": 0.5, "y": 0.26},
+    {"file": "IMG_7212.mov",   "start": 0.5, "dur": 7.5}
+  ],
+  "transitions": [0.4, 0.4, 0.6],
+  "texts": [
+    {"name": "h1", "style": "box_white", "text": "Tháng 2, mình mất con…", "size": 72, "cy": 1250, "start": 0, "dur": 2.57, "fadein": 0.01},
+    {"name": "h2", "style": "box_pink", "text": "và điều kỳ diệu 3 tháng sau", "size": 60, "cy": 1375, "start": 1.1, "dur": 1.47, "fadein": 0.2},
+    {"name": "t2", "style": "shadow", "text": "Giờ thấy mẹ khác mất con,\nmình vẫn khóc như vậy", "size": 70, "cy": 440, "start": 2.57, "dur": 3.2},
+    {"name": "t3", "style": "shadow", "text": "Mình đã nghĩ phải lâu lắm mới dám mong lại…", "size": 70, "cy": 440, "start": 5.77, "dur": 2.8},
+    {"name": "t4", "style": "shadow", "text": "Vậy mà tháng 5, con quay lại với mẹ rồi", "size": 66, "cy": 1180, "start": 8.57, "dur": 2.6, "fadein": 0.3},
+    {"name": "t5", "style": "shadow", "text": "Cảm ơn con đã đến.\nMẹ thương con nhiều lắm", "size": 66, "cy": 1180, "start": 11.17, "dur": 4.6, "fadein": 0.3}
+  ]
+}

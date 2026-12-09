@@ -1,0 +1,25 @@
+{
+ "_ghi_chu": "Clip 20 V2 - 1 cảnh liền + 1 khối chữ to (kiểu mẫu Mira gửi), chữ tạo bằng make_v2.py",
+ "source_dir": "/Users/mira/Library/CloudStorage/OneDrive-SharedLibraries-OneDrive-Personal/6. Tiktok-Utube Project/2. Trinh Ơi Bầu Rồi - code/1-video-goc/20. Ăn trứng cho ck con khác",
+ "output": "/Users/mira/Library/CloudStorage/OneDrive-SharedLibraries-OneDrive-Personal/6. Tiktok-Utube Project/2. Trinh Ơi Bầu Rồi - code/3-thanh-pham/20. Ăn trứng cho ck con khác - V5.mp4",
+ "segments": [
+  {
+   "file": "IMG_7679.MP4",
+   "start": 26.0,
+   "dur": 9.3
+  }
+ ],
+ "transitions": [],
+ "texts": [
+  {
+   "name": "m",
+   "style": "shadow",
+   "text": "",
+   "size": 54,
+   "cy": 1200,
+   "start": 0,
+   "dur": 9.3,
+   "fadein": 0
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "output": "/Users/mira/Library/CloudStorage/OneDrive-SharedLibraries-OneDrive-Personal/6. Tiktok-Utube Project/2. Trinh Ơi Bầu Rồi - code/3-thanh-pham/18. Đi khám thai - V5.mp4",
+ "fade": 0.35,
+ "segments": [
+  {
+   "file": "IMG_7604.mov",
+   "start": 0.0,
+   "dur": 1.9,
+   "zoom": 1.25,
+   "x": 0.0,
+   "y": 0.78,
+   "voice": true,
+   "blur": [
+    250,
+    455,
+    400,
+    95
+   ]
+  },
+  {
+   "file": "IMG_7603.MOV",
+   "start": 0.0,
+   "dur": 2.1,
+   "zoom": 1.6,
+   "x": 0.247,
+   "y": 0.417,
+   "blur": [
+    300,
+    520,
+    560,
+    140
+   ]
+  },
+  {
+   "file": "IMG_7604.mov",
+   "start": 3.85,
+   "dur": 3.35,
+   "zoom": 1.4,
+   "x": 0.0,
+   "y": 0.72,
+   "voice": true,
+   "blur": [
+    290,
+    390,
+    360,
+    100
+   ]
+  },
+  {
+   "file": "IMG_7610.MOV",
+   "start": 1.9,
+   "dur": 4.6,
+   "voice": true
+  },
+  {
+   "file": "IMG_7610.MOV",
+   "start": 26.9,
+   "dur": 3.0
+  },
+  {
+   "file": "IMG_7613.PNG",
+   "dur": 3.6
+  }
+ ],
+ "texts": [
+  {
+   "name": "h1",
+   "style": "box_white",
+   "text": "Kết quả siêu âm 21 tuần\nnè các mom",
+   "size": 66,
+   "cy": 320,
+   "start": 0,
+   "dur": 2.95,
+   "fadein": 0
+  },
+  {
+   "name": "s1",
+   "style": "shadow",
+   "text": "Bác sĩ: Đố mẹ biết là trai hay gái?",
+   "size": 56,
+   "cy": 1150,
+   "start": 0,
+   "dur": 1.75,
+   "fadein": 0
+  },
+  {
+   "name": "s2",
+   "style": "box_pink",
+   "text": "Các mom đoán xem…",
+   "size": 66,
+   "cy": 1250,
+   "start": 1.65,
+   "dur": 1.75,
+   "fadein": 0.15
+  },
+  {
+   "name": "s3",
+   "style": "shadow",
+   "text": "Dài thườn thượt thế này,\ndài nhất thành phố Hà Đông rồi nè",
+   "size": 52,
+   "cy": 1200,
+   "start": 3.4,
+   "dur": 3.0
+  },
+  {
+   "name": "s5",
+   "style": "shadow",
+   "text": "Tất cả các chỉ số\nđều bình thường",
+   "size": 60,
+   "cy": 1370,
+   "start": 6.4,
+   "dur": 2.3
+  },
+  {
+   "name": "s6",
+   "style": "shadow",
+   "text": "Chiều dài CTC\ncũng bình thường",
+   "size": 60,
+   "cy": 1370,
+   "start": 8.7,
+   "dur": 1.95,
+   "fadein": 0.1
+  },
+  {
+   "name": "s7",
+   "style": "shadow",
+   "text": "Đi 1 mình mà về vui cả ngày",
+   "size": 60,
+   "cy": 1370,
+   "start": 10.7,
+   "dur": 2.6
+  },
+  {
+   "name": "s8",
+   "style": "box_pink",
+   "text": "Mom thấy con\ngiống bố hay mẹ?",
+   "size": 68,
+   "cy": 1300,
+   "start": 13.4,
+   "dur": 3.4
+  }
+ ]
+}

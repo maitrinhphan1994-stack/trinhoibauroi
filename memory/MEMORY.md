@@ -1,0 +1,3 @@
+- [Không thu nhỏ hình](khong-thu-nho-hinh.md) — giữ khung đầy, chữ né vật thì chia khúc
+- [Nhạc tự soạn bị chê](nhac-tu-soan-bi-che.md) — mặc định giao bản tiếng gốc, không tự làm bản có nhạc
+- [Không nhạc tự soạn, không tư liệu ngoài](no-synth-music.md) — chỉ 1 bản không nhạc, chỉ cảnh Mira quay

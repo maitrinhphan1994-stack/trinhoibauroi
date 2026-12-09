@@ -1,0 +1,1 @@
+drawtext=fontfile='/System/Library/Fonts/Supplemental/Arial Bold.ttf':text='%{eif\:trunc(min(t\,10.9))\:d\:2},%{eif\:mod(trunc(min(t\,10.9)*10)\,10)\:d} giây':fontsize=88:fontcolor=white:box=1:boxcolor=0xE8507A@0.92:boxborderw=24:x=(1020-text_w)/2:y=1250

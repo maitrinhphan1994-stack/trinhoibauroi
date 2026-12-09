@@ -1,0 +1,151 @@
+{
+ "_ghi_chu": "Clip 2 - Làm sổ nhật kí cho em bé. Hook cận mặt áp siêu âm → lộ sổ → dán ảnh → miết tay → viết → mèo → kết nhìn camera cười.",
+ "source_dir": "/Users/mira/Library/CloudStorage/OneDrive-SharedLibraries-OneDrive-Personal/6. Tiktok-Utube Project/2. Trinh Ơi Bầu Rồi - code/1-video-goc/2. Làm sổ nhật kí cho em bé",
+ "output": "/Users/mira/video-tools/tmp/clip2/nomusic_v3.mp4",
+ "segments": [
+  {
+   "file": "IMG_7132.mov",
+   "start": 46.15,
+   "dur": 1.6,
+   "zoom": 1.5,
+   "x": 0.45,
+   "y": 0.11
+  },
+  {
+   "file": "IMG_7136.MOV",
+   "start": 180.0,
+   "dur": 3.8,
+   "zoom": 1.35,
+   "x": 0.5,
+   "y": 0.85
+  },
+  {
+   "file": "IMG_7136.MOV",
+   "start": 77.5,
+   "dur": 3.0
+  },
+  {
+   "file": "IMG_7136.MOV",
+   "start": 164.5,
+   "dur": 2.7,
+   "zoom": 1.3,
+   "x": 0.5,
+   "y": 0.9
+  },
+  {
+   "file": "IMG_7136.MOV",
+   "start": 96.0,
+   "dur": 2.7,
+   "zoom": 1.08,
+   "x": 0.5,
+   "y": 0.4
+  },
+  {
+   "file": "IMG_7135 3.mov",
+   "start": 0.5,
+   "dur": 2.7
+  },
+  {
+   "file": "IMG_7135 2.MOV",
+   "start": 17.9,
+   "dur": 4.15,
+   "zoom": 1.1,
+   "x": 0.5,
+   "y": 0.6
+  }
+ ],
+ "transitions": [
+  0.4,
+  0.4,
+  0.4,
+  0.4,
+  0.4,
+  0.4
+ ],
+ "texts": [
+  {
+   "name": "h1",
+   "style": "box_white",
+   "text": "Điều mình TIẾC NHẤT\nlần mang bầu trước:",
+   "size": 70,
+   "cy": 1170,
+   "start": 0,
+   "dur": 2.5,
+   "fadein": 0
+  },
+  {
+   "name": "h2",
+   "style": "box_pink",
+   "text": "không kịp làm cái này cho con",
+   "size": 60,
+   "cy": 1350,
+   "start": 0,
+   "dur": 2.5,
+   "fadein": 0
+  },
+  {
+   "name": "t2",
+   "style": "shadow",
+   "text": "Sổ nhật ký thai kỳ,\ndán từng tấm siêu âm",
+   "size": 70,
+   "cy": 720,
+   "start": 2.5,
+   "dur": 2.1
+  },
+  {
+   "name": "t3",
+   "style": "shadow",
+   "text": "Bé đầu mình mất\nkhi chưa kịp viết gì…",
+   "size": 70,
+   "cy": 880,
+   "start": 4.6,
+   "dur": 2.6
+  },
+  {
+   "name": "t4",
+   "style": "shadow",
+   "text": "Nên em bé cầu vồng này,\nmình ghi lại hết",
+   "size": 68,
+   "cy": 620,
+   "start": 7.2,
+   "dur": 2.3
+  },
+  {
+   "name": "t5",
+   "style": "shadow",
+   "text": "Tuần 20:\ncon đã biết đạp mẹ rồi",
+   "size": 68,
+   "cy": 650,
+   "start": 9.5,
+   "dur": 2.3
+  },
+  {
+   "name": "t6",
+   "style": "shadow",
+   "text": "Mỗi tấm siêu âm\nlà một lần mẹ được gặp con",
+   "size": 66,
+   "cy": 660,
+   "start": 11.8,
+   "dur": 2.3
+  },
+  {
+   "name": "t7",
+   "style": "shadow",
+   "text": "Sau này con lớn,\nmẹ đưa con đọc",
+   "size": 70,
+   "cy": 960,
+   "start": 14.1,
+   "dur": 2.0,
+   "fadein": 0.3
+  },
+  {
+   "name": "t8",
+   "style": "box_pink",
+   "text": "Mom bầu lưu lại\nlàm cho con nha",
+   "size": 64,
+   "cy": 960,
+   "start": 16.1,
+   "dur": 2.15
+  }
+ ]
+}

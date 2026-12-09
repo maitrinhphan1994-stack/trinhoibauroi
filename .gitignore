@@ -1,0 +1,21 @@
+# Video gốc / video xuất: nặng, để trên OneDrive, không đưa lên GitHub
+1-video-goc/
+2-video-xuat/
+*.mp4
+*.mov
+*.MOV
+*.m4a
+*.wav
+*.mp3
+*.heic
+*.HEIC
+*.jpg
+*.jpeg
+*.png
+
+# Rác hệ thống / Python
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.claude/settings.local.json

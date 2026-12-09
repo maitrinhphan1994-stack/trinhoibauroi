@@ -1,0 +1,13 @@
+{
+ "source_dir": "/Users/mira/video-tools/tmp/clip26/src",
+ "output": "/Users/mira/Library/CloudStorage/OneDrive-SharedLibraries-OneDrive-Personal/6. Tiktok-Utube Project/2. Trinh Ơi Bầu Rồi - code/3-thanh-pham/26. Học lớp tiền sản vinmec.mp4",
+ "segments": [
+  {"file": "8201.mp4", "start": 0.0, "dur": 2.6},
+  {"file": "8201.mp4", "start": 18.9, "dur": 2.6},
+  {"file": "8203.mp4", "start": 2.7, "dur": 1.9},
+  {"file": "8201.mp4", "start": 22.0, "dur": 2.2},
+  {"file": "8201.mp4", "start": 30.25, "dur": 1.65}
+ ],
+ "transitions": [0.3, 0.3, 0.3, 0.3],
+ "texts": [{"name": "m", "start": 0, "dur": 9.75, "fadein": 0}]
+}

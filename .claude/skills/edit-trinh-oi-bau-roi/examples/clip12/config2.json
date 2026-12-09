@@ -1,0 +1,16 @@
+{
+  "_ghi_chu": "Clip 12 V2 - 1 cảnh liền + đồng hồ bấm giờ (thêm bằng drawtext sau khi render).",
+  "source_dir": "/Users/mira/Library/CloudStorage/OneDrive-SharedLibraries-OneDrive-Personal/6. Tiktok-Utube Project/2. Trinh Ơi Bầu Rồi - code/1-video-goc/12. Bầu mà ck ko mua cho chiếc giường",
+  "output": "/Users/mira/video-tools/tmp/clip12/v2_notimer.mp4",
+  "segments": [ {"file": "IMG_7225.mov", "start": 0.3, "dur": 12.44} ],
+  "transitions": [],
+  "texts": [
+    {"name": "h1", "style": "box_white", "text": "Bầu 20 tuần, không có giường", "size": 64, "cy": 330, "start": 0, "dur": 2.6, "fadein": 0},
+    {"name": "h2", "style": "box_pink", "text": "đi tè lúc 2h sáng mất bao lâu?", "size": 62, "cy": 450, "start": 0, "dur": 2.6, "fadein": 0},
+    {"name": "s1", "style": "shadow", "text": "chống…", "size": 76, "cy": 400, "start": 2.6, "dur": 1.9},
+    {"name": "s2", "style": "shadow", "text": "nghỉ giữa hiệp…", "size": 76, "cy": 400, "start": 4.5, "dur": 2.0},
+    {"name": "s3", "style": "shadow", "text": "vượt gối ôm…", "size": 76, "cy": 400, "start": 6.5, "dur": 2.7},
+    {"name": "s4", "style": "shadow", "text": "đứng dậy…", "size": 76, "cy": 400, "start": 9.2, "dur": 1.7},
+    {"name": "e1", "style": "box_pink", "text": "Chồng ơi, mua giường đi mà!", "size": 62, "cy": 400, "start": 10.9, "dur": 1.54, "fadein": 0.1}
+  ]
+}
