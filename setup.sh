@@ -65,8 +65,9 @@ fi
 # 4. Skill: symlink về repo
 SK="$HOME/.claude/skills/edit-trinh-oi-bau-roi"
 if [ -e "$SK" ] && [ ! -L "$SK" ]; then
-  mv "$SK" "$SK.bak.$(date +%Y%m%d%H%M%S)"
-  echo "→ Đã cất skill cũ sang $SK.bak.*"
+  mkdir -p "$HOME/.claude/skills-backup"
+  mv "$SK" "$HOME/.claude/skills-backup/edit-trinh-oi-bau-roi-$(date +%Y%m%d%H%M%S)"
+  echo "→ Đã cất skill cũ sang ~/.claude/skills-backup/"
 fi
 ln -sfn "$REPO/.claude/skills/edit-trinh-oi-bau-roi" "$SK"
 echo "→ Skill: $SK -> repo"
