@@ -23,15 +23,17 @@ bash setup.sh
 
 Font chữ dùng font hệ thống macOS (`/System/Library/Fonts/SFNS.ttf`), nên cần máy Mac.
 
-## Giữ đồng bộ giữa các máy
+## Tự đồng bộ giữa các máy
 
-Trước khi làm:
-```bash
-git pull
-```
-Sau khi Claude sửa skill hoặc học thêm điều mới:
-```bash
-./sync-memory.sh && git add -A && git commit -m "Cập nhật skill/memory" && git push
-```
+Không cần làm tay. Khi mở thư mục repo trong Claude Code, hook trong `.claude/settings.json` sẽ chạy `auto-sync.sh`:
+
+- **Mở phiên mới** → kéo bản mới nhất từ GitHub (skill, memory của máy khác) về máy này.
+- **Claude làm xong mỗi lượt** → gom memory của máy này, commit mọi thay đổi trong repo rồi đẩy lên GitHub (chạy ngầm).
+
+Nhật ký ở `.git/auto-sync.log`. Nếu hai máy sửa cùng một chỗ cùng lúc (xung đột), script dừng và báo; nhờ Claude xem log để gộp tay.
+
+Chạy tay khi cần: `./auto-sync.sh push`
+
+Lần đầu mở repo trên máy mới, Claude Code sẽ hỏi có tin thư mục này không: chọn tin thì hook mới chạy.
 
 Ghi chú: một số file trong `examples/` còn đường dẫn tuyệt đối của máy cũ (`/Users/mira/...`) — đó là ví dụ để Claude copy rồi sửa, không cần chạy nguyên.
