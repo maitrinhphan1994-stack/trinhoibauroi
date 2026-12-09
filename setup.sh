@@ -1,7 +1,7 @@
 #!/bin/bash
 # Cài môi trường dựng clip "Trinh Ơi Bầu Rồi" trên một máy Mac mới.
 # Chạy từ thư mục repo:  bash setup.sh
-#   - tải uv + ffmpeg/ffprobe vào ~/video-tools/bin
+#   - tải uv + ffmpeg/ffprobe + gh vào ~/video-tools/bin, đăng nhập GitHub
 #   - tạo ~/video-tools/whisper-venv (faster-whisper) và analysis-venv (librosa…)
 #   - nối skill vào ~/.claude/skills (symlink -> sửa ở repo là máy dùng luôn)
 #   - chép memory vào ~/.claude/projects/<thư mục repo>/memory
@@ -31,6 +31,24 @@ for t in ffmpeg ffprobe; do
     rm -rf "$tmp"
   fi
 done
+
+# 2b. GitHub CLI (gh) + đăng nhập, để git push/pull không hỏi mật khẩu
+if [ ! -x "$VT/bin/gh" ]; then
+  echo "→ Tải GitHub CLI (gh)"
+  tmp="$(mktemp -d)"
+  url="$(curl -s https://api.github.com/repos/cli/cli/releases/latest | grep -oE 'https://[^"]*macOS_arm64\.zip' | head -1)"
+  [ -n "$url" ] || { echo "Không tìm thấy link gh — tải tay ở https://cli.github.com"; exit 1; }
+  curl -sSL -o "$tmp/gh.zip" "$url"
+  unzip -q -o "$tmp/gh.zip" -d "$tmp" && cp "$tmp"/*/bin/gh "$VT/bin/gh" && chmod +x "$VT/bin/gh"
+  xattr -d com.apple.quarantine "$VT/bin/gh" 2>/dev/null || true
+  rm -rf "$tmp"
+fi
+if ! "$VT/bin/gh" auth status -h github.com >/dev/null 2>&1; then
+  echo "→ Đăng nhập GitHub: mã 8 ký tự hiện bên dưới (đã chép vào clipboard)."
+  echo "  Mở https://github.com/login/device, dán mã, bấm Authorize — script tự chạy tiếp."
+  "$VT/bin/gh" auth login --hostname github.com --git-protocol https --web --skip-ssh-key < /dev/null
+fi
+"$VT/bin/gh" auth setup-git
 
 # 3. Môi trường Python
 if [ ! -x "$VT/whisper-venv/bin/python" ]; then

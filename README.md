@@ -19,7 +19,7 @@ cd "2. Trinh Ơi Bầu Rồi - code"
 bash setup.sh
 ```
 
-`setup.sh` tạo `~/video-tools/` (uv, ffmpeg, ffprobe, `whisper-venv`, `analysis-venv`), nối skill vào `~/.claude/skills/` bằng symlink, và chép memory vào thư mục project của Claude. Sau đó bỏ video vào `1-video-goc/<số>. <chủ đề>/` (hoặc clone repo ngay trong thư mục OneDrive đã có video) và nói với Claude: **"Edit Trinh oi bau roi, làm clip số X"**.
+`setup.sh` tạo `~/video-tools/` (uv, ffmpeg, ffprobe, gh, `whisper-venv`, `analysis-venv`), đăng nhập GitHub (mở https://github.com/login/device, dán mã script in ra, bấm Authorize), nối skill vào `~/.claude/skills/` bằng symlink, và chép memory vào thư mục project của Claude. Sau đó bỏ video vào `1-video-goc/<số>. <chủ đề>/` (hoặc clone repo ngay trong thư mục OneDrive đã có video) và nói với Claude: **"Edit Trinh oi bau roi, làm clip số X"**.
 
 Font chữ dùng font hệ thống macOS (`/System/Library/Fonts/SFNS.ttf`), nên cần máy Mac.
 
